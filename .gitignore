@@ -1,0 +1,7 @@
+.streamlit/secrets.toml
+venv/
+.venv/
+__pycache__/
+*.csv
+token.txt
+respuesta.json
