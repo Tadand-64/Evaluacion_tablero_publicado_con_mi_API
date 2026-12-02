@@ -3,7 +3,7 @@
 Tablero en Streamlit que consume la API de **TMDB (The Movie Database)** con llave
 y analiza las 400 películas más votadas estrenadas de 2015 a 2024.
 
-- App publicada: https://TU-APP.streamlit.app  ← (cámbialo por tu liga)
+- App publicada: https://tablero-tmdb.streamlit.app
 - Herramientas de Visualización · Unidad III · UPQ
 
 ## Correr en local
